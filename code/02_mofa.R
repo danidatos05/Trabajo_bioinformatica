@@ -1,7 +1,8 @@
-if (!require("BiocManager", quietly = TRUE))
-  install.packages("BiocManager")
+# if (!require("BiocManager", quietly = TRUE))
+#   install.packages("BiocManager")
+# 
+# BiocManager::install("MOFA2")
 
-BiocManager::install("MOFA2")
 library(MOFA2)
 library(dplyr)
 library(ggplot2)
